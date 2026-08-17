@@ -24,15 +24,15 @@
 name: Altamash Ahmad
 role: Full Stack Developer
 location: India
-currently_working_on: My Portfolio
+currently_working_on: API Export Automation System
 currently_learning: [Next.js, MERN Stack]
 ask_me_about: [React.js, Java, Web Development]
 fun_fact: I turn coffee into clean, user-friendly web pages ☕️
 ```
 
-- 🔭 Currently building **My Portfolio**
-- 🌱 Currently leveling up in **Next.js & the MERN stack**
-- 💬 Happy to talk about **React.js, Java, and everything web dev**
+- 🔭 Currently building **API Export Automation System**
+- 🌱 Currently leveling up in **Next.js & Flask**
+- 💬 Happy to talk about **Java, Python and everything web dev**
 - 📫 Reach me at **work.altamashahmad@gmail.com**
 - ⚡ Fun fact: I care way too much about pixel-perfect UI
 
