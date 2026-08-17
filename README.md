@@ -52,16 +52,12 @@ fun_fact: I care way too much about pixel-perfect UI ☕️
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ahmadaltamash&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" height="180"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadaltamash&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api?username=ahmadaltamash&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&cache_seconds=1800" alt="GitHub Stats" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadaltamash&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=1800" alt="Top Languages" height="180"/>
 
 <br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=ahmadaltamash&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="70%"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmadaltamash&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" width="95%"/>
 
 </div>
 
