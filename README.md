@@ -52,8 +52,8 @@ fun_fact: I care way too much about pixel-perfect UI ☕️
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ahmadaltamash&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&cache_seconds=1800" alt="GitHub Stats" height="180"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadaltamash&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=1800" alt="Top Languages" height="180"/>
+<img src="https://vercel.com/altamash-ahmads-projects/github-readme-stats/9XUy2UotsMCG7q9jtHfx99rxCRZ5" alt="GitHub Stats" height="180"/>
+<img src="https://vercel.com/altamash-ahmads-projects/github-readme-stats/9XUy2UotsMCG7q9jtHfx99rxCRZ5" alt="Top Languages" height="180"/>
 
 <br/>
 
