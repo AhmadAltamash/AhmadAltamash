@@ -48,31 +48,6 @@ fun_fact: I care way too much about pixel-perfect UI ☕️
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E75B6,100:0A2540&height=3&width=100%25" width="100%"/>
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://vercel.com/altamash-ahmads-projects/github-readme-stats/9XUy2UotsMCG7q9jtHfx99rxCRZ5" alt="GitHub Stats" height="180"/>
-<img src="https://vercel.com/altamash-ahmads-projects/github-readme-stats/9XUy2UotsMCG7q9jtHfx99rxCRZ5" alt="Top Languages" height="180"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ahmadaltamash&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="70%"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E75B6,100:0A2540&height=3&width=100%25" width="100%"/>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=ahmadaltamash&theme=tokyonight&no-frame=true&no-bg=false&margin-w=8&margin-h=8&row=1&column=7" alt="Trophies" />
-</div>
-
-> **Note:** the trophy card above is served by a free, community-hosted API that occasionally rate-limits or times out — if it shows a broken image after you push, it's a temporary host issue, not your markdown. Just refresh in a few minutes, or see the self-hosted alternative at the bottom of this message.
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E75B6,100:0A2540&height=3&width=100%25" width="100%"/>
-
 ## 🤝 Connect With Me
 
 <div align="center">
