@@ -42,7 +42,7 @@ fun_fact: I care way too much about pixel-perfect UI ☕️
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=java,py,js,ts,react,nextjs,nodejs,express,flask,tailwind&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,firebase,docker,git,jenkins,kafka,postman,nestjs,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,firebase,docker,git,jenkins,kafka,postman,nestjs,gcp&theme=dark" />
 
 </div>
 
