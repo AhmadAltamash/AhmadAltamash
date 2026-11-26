@@ -46,6 +46,11 @@ fun_fact: I care way too much about pixel-perfect UI ☕️
 
 </div>
 
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=AhmadAltamash&theme=transparent&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=AhmadAltamash&theme=transparent&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=AhmadAltamash&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E75B6,100:0A2540&height=3&width=100%25" width="100%"/>
 
 ## 🤝 Connect With Me
